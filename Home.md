@@ -1,3 +1,3 @@
 This project means no harm.
 
-[API Documentation](API Documentation)
+[API Documentation](https://github.com/Bizilizi/python-crypto-exchange/wiki/Api-documentation)
